@@ -95,7 +95,9 @@ NCMtoMP3/
 
 ## 第三方组件与许可
 
-本仓库代码以 **MIT** 协议开源，详见 [LICENSE](LICENSE)。但 `runtime/` 里打包的第三方组件遵循各自的协议，**不适用 MIT**：
+本仓库中的原创代码、打包脚本与文档以 **MIT** 协议开源，详见 [LICENSE](LICENSE)。
+
+但 `runtime/` 里打包的第三方组件遵循各自的协议，**不适用 MIT**，完整声明见 [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md)：
 
 | 组件 | 版本 | 许可证 |
 | --- | --- | --- |
