@@ -1,0 +1,13 @@
+* text=auto
+
+# 可执行文件与二进制资源按原样存储，避免换行符转换损坏
+*.exe   binary
+*.dll   binary
+*.pyd   binary
+
+# 便携运行环境整体不做换行符转换（含 Tcl 编码表、tzdata 等对内容敏感的数据文件）
+runtime/** -text
+
+# 脚本与说明文档统一使用 CRLF，保证在 Windows 下双击即可运行
+*.bat   text eol=crlf
+*.txt   text eol=crlf
